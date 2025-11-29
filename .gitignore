@@ -1,0 +1,35 @@
+# OS / Editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# PHP
+vendor/
+composer.lock
+
+# Environment / Secrets
+.env
+.env.*
+
+# Logs / temp
+*.log
+/tmp/
+/cache/
+
+# Uploads (keep if you want sample images; uncomment to ignore)
+# assets/uploads/
+
+# DB dumps (optional - large & sensitive). Keep schema.sql but ignore exports.
+*.sql
+!schema.sql
+
+# Node / front-end (if added later)
+node_modules/
+
+# Backups
+*.bak
+*.old
+
+# Misc
+*.swp
